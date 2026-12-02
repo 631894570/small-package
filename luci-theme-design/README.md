@@ -59,12 +59,10 @@ make V=s
 
 <details> <summary>iOS</summary>
 <img src="./preview/webapp_home.PNG"/>
-<img src="./preview/webapp_vssr.PNG"/>
 </details>
 
 <details> <summary>iPadOS</summary>
 <img src="./preview/IMG_0328.PNG"/>
-<img src="./preview/IMG_0329.PNG"/>
 </details>
 
 <img src="./preview/login.png"/>
@@ -72,7 +70,4 @@ make V=s
 <img src="./preview/page.png"/>
 <img src="./preview/home.png"/>
 <img src="./preview/light.png"/>
-<img src="./preview/home1.png"/>
-<img src="./preview/wifi.png"/>
-<img src="./preview/iface.png"/>
 <img src="./preview/firewall.png"/>
